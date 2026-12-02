@@ -8,6 +8,14 @@ funnier on a first read, convincing enough that the sale could happen,
 original, and spending its 199 characters well -- and writes the best one
 to /output/entry.txt, exactly as the competition's program/v1 harness
 expects.
+
+Version 2 is a full rework of the v1 entry (rank 1142/2755 in round 2).
+The v1 line sold status through colony gossip and a walrus who bought
+two; it read like generic ad copy and its middle sagged. V2 drops the
+walrus entirely and finds a fresher, penguin-specific angle: gentoo
+penguins propose with a pebble, so this cube is the proposal gift that
+beats every pebble on the beach -- romance as the reason to buy, which
+no snow, cold or fish joke can touch.
 """
 
 import os
@@ -16,48 +24,67 @@ import os
 # brief's own order: pitches ice to a penguin, funnier, more convincing,
 # more original, spends its characters well).
 # The brief warns against the moves a hundred other lines will reach for:
-# snow, cold and fish jokes. So the pitch sells status and scarcity, not
-# temperature: the neighbours' envy, and a walrus who already bought two.
+# snow, cold and fish jokes. Every candidate below sells a motive instead
+# of temperature: romance, ownership, real estate, honesty, a fresh start,
+# retirement, or a timeshare.
 CANDIDATES = [
     (
-        "Forget the colony gossip \u2014 this cube is hand-carved, "
-        "maintenance-free, and guaranteed to make the neighbours ask "
-        "where you got it. The walrus already bought two.",
-        "best: a reason to want it (status), a clean setup, and the "
-        "walrus turns the sale into a fact, with no snow, cold or fish",
-        (10, 9, 9, 10, 9),
+        "Every penguin proposes with a pebble \u2014 be the first to "
+        "propose with a cube. Hand-carved, one of one, and she'll say "
+        "yes before the colony's bachelors have even found their pebbles.",
+        "best: a real penguin ritual (the pebble proposal) turned into "
+        "the reason to buy, with a surprise turn, a motive that matters "
+        "to a penguin, and no snow, cold or fish anywhere; 'the colony's "
+        "bachelors' sharpens the race at the end",
+        (10, 10, 9, 10, 9),
     ),
     (
-        "Why waddle to the water every day when this cube comes to you? "
-        "One cube, zero effort, and your neighbours will think you "
-        "hired staff.",
-        "convenience plus status is convincing, but the question setup "
-        "spends characters asking instead of selling",
-        (10, 8, 9, 8, 8),
+        "You're standing on ice you don't own. This cube comes with a "
+        "deed, your name carved into it, and bragging rights no penguin "
+        "on this berg can borrow, rent, or steal.",
+        "ownership is a strong motive and the deed is original, but the "
+        "setup lectures the penguin instead of making him laugh",
+        (10, 8, 9, 9, 8),
     ),
     (
-        "This isn't ice. It's a portable VIP lounge for your feet, "
-        "pre-chilled, zero maintenance, and every penguin in the colony "
-        "is already asking where you got it.",
-        "the VIP lounge is a fun image, but 'pre-chilled' is the cold "
-        "joke the brief warns against, in a new coat",
-        (10, 8, 7, 6, 8),
+        "Location, location, location: this cube is on the sunny side of "
+        "the berg, pre-furnished with a view, and the neighbours have "
+        "already made three offers. Yours, if you're quick.",
+        "the estate-agent voice is funny and scarcity sells, but three "
+        "offers is a familiar sales trope wearing a penguin suit",
+        (10, 9, 8, 9, 8),
     ),
     (
-        "Limited edition: hand-carved, glacier-free, and guaranteed to "
-        "make the other penguins ask where you got it. Act now \u2014 "
-        "the walrus already bought two.",
-        "the walrus turn works, but 'glacier-free' is still a cold joke, "
-        "and 'limited edition' is ad copy, not a pitch",
-        (10, 7, 7, 6, 7),
+        "I'll be honest \u2014 you don't need this ice. You need what "
+        "comes with it: the only cube on the berg the other penguins "
+        "point at, whisper about, and quietly wish they'd bought first.",
+        "the honest-salesman turn is disarming and funny, but it spends "
+        "its best characters on a confession, not on the sale",
+        (10, 9, 8, 9, 8),
     ),
     (
-        "Your iceberg is melting, friend \u2014 buy my ice now and "
-        "you'll be the only penguin on the block with a backup plan and "
-        "a cocktail.",
-        "the melting iceberg is a climate gag about cold, and the "
-        "cocktail is a wink, not a reason to buy",
-        (9, 7, 6, 5, 7),
+        "She took the nest, the pebbles, and the good berg. Start over "
+        "with this cube \u2014 hand-carved, yours alone, and the first "
+        "thing on this ice that's ever been truly yours.",
+        "the divorce setup lands a laugh, but sympathy is a weaker "
+        "motive than romance, and the pitch arrives late",
+        (10, 9, 7, 9, 8),
+    ),
+    (
+        "Every penguin's retirement is melting. This cube is your nest "
+        "egg: hand-carved, portable, and the only savings account that "
+        "never makes you waddle to the bank.",
+        "the nest-egg metaphor is neat, but 'melting' leans on the cold "
+        "the brief warns against, and the bank joke is a mild smile",
+        (10, 8, 8, 8, 8),
+    ),
+    (
+        "Why own a whole iceberg when you can own its best cube? One "
+        "cube, zero upkeep, every penguin on the berg already jealous "
+        "\u2014 a timeshare where someone else did the paperwork.",
+        "the timeshare twist is original, but the joke is about "
+        "paperwork, not about the penguin, so the laugh is thin",
+        (10, 8, 8, 8, 8),
     ),
 ]
 

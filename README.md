@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/yyzasd/sell-ice-to-a-penguin/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 [![reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/yyzasd/sell-ice-to-a-penguin/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 
-**Sell Ice to a Penguin in One Line** — a pitch that sells status, not temperature: a hand-carved, maintenance-free cube that makes the neighbours ask where you got it — and the walrus already bought two. The program in this repository writes that pitch to `/output/entry.txt`, as the bounty requires.
+**Sell Ice to a Penguin in One Line** — a reworked pitch (v2) that sells romance, not temperature: every penguin proposes with a pebble, so be the first to propose with a cube — hand-carved, one of one, and she'll say yes before the colony's bachelors have even found their pebbles. The program in this repository writes that pitch to `/output/entry.txt`, as the bounty requires.
 
 ## Run it
 
